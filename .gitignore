@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Checkpoints / model weights
+*.pth
+/checkpoints/
+
+# CSVs, dataset files
+*.csv
+/data/
+# Or wherever your dataset is stored
+# Example: if dataset in PROCESSED_DATA_DIR, ignore that folder
+/processed_data/
+
+# Jupyter notebooks checkpoints
+*.ipynb_checkpoints
+
+# OS generated files
+.DS_Store
+Thumbs.db
